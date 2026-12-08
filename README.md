@@ -6,11 +6,11 @@ Forensics, Miscellaneous and Steganography challenges I authored for the Securin
 
 | Category | Challenges |
 |----------|------------|
-| Forensics | 11 |
+| Forensics | 8 |
 | Miscellaneous | 4 |
 | Steganography | 8 |
 
-Each folder contains the challenge files, the description and the flag. Some also include the script used to generate the task.
+Each folder contains the challenge files, the description, a writeup and the flag. Some also include the script used to generate the task.
 
 Flag format: `Securinets{...}`
 
